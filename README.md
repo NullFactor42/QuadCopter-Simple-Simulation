@@ -324,4 +324,8 @@ Render y telemetría
 
 ## Licencia
 
-Aún no se ha definido una licencia para el proyecto.
+Este proyecto se distribuye bajo la licencia MIT.
+
+Se permite utilizar, modificar y redistribuir el software, incluso con fines comerciales, conforme a los términos de dicha licencia.
+
+Consulta el archivo [LICENSE](LICENSE) para más información.
